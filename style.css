@@ -191,6 +191,15 @@ h1,h2,h3{font-family:var(--font-head);line-height:1.08;margin:0;letter-spacing:-
 .btn--ig:hover{transform:translateY(-2px) scale(1.02);box-shadow:0 16px 34px -16px rgba(220,39,67,0.6);}
 
 /* ---------------------------------------------------------------- Contact -- */
+.donate{background:var(--surface);padding:56px 0;scroll-margin-top:var(--nav-h);}
+.donate__inner{display:flex;align-items:center;justify-content:center;gap:56px;}
+.donate__text{max-width:46ch;}
+.donate__title{font-size:1.7rem;margin:0 0 8px;}
+.donate__btn{margin-top:18px;}
+.donate__btn:hover{background:var(--black);color:#fff;}
+.donate__qr{flex:none;width:150px;height:150px;padding:8px;background:#fff;border:1px solid var(--line);border-radius:var(--radius);}
+@media (max-width:640px){.donate__inner{flex-direction:column;align-items:flex-start;gap:26px;}}
+
 .contact{background:var(--black);color:#fff;}
 .contact .eyebrow{color:var(--accent);}
 .contact .section__title{color:#fff;}
